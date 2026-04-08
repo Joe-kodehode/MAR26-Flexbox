@@ -1,0 +1,163 @@
+/* Basic Page Styling */
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 20px;
+  background-color: #f4f4f4;
+}
+
+section {
+  margin-bottom: 40px;
+  padding: 20px;
+  background-color: white;
+  /* thickness, style, color */
+  border: 1px solid #ddd;
+}
+
+.box {
+  background-color: steelblue;
+  color: white;
+  padding: 20px;
+  margin: 5px;
+  text-align: center;
+  min-width: 60px;
+}
+
+/* Basic Flexbox */
+
+.container {
+  /* This turns the parent into a flex container */
+  display: flex;
+
+  border: 2px solid #333;
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #fafafa;
+}
+
+/* Flex-Direction */
+/* By default, flexbox gives flex-direction: row */
+.direction-row {
+  flex-direction: row;
+}
+
+.direction-column {
+  flex-direction: column;
+}
+
+/* Justify-Content */
+
+.justify-center {
+  justify-content: center;
+
+  /* By default, justify-content is set to start (left side) */
+  /* justify-content: start; */
+  /* justify-content: end; */
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-around {
+  justify-content: space-around;
+}
+
+.justify-evenly {
+  justify-content: space-evenly;
+}
+
+/* Align-Items */
+
+.tall-container {
+  height: 150px;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.align-end {
+  align-items: end;
+}
+
+/* Gap */
+
+.with-gap {
+  gap: 20px;
+}
+
+/* Wrap */
+.wrap-example {
+  flex-wrap: wrap;
+}
+
+/* Grow */
+.grow-1 {
+  flex-grow: 1;
+}
+
+.grow-2 {
+  flex-grow: 10;
+}
+
+.grow-3 {
+  flex-grow: 1;
+}
+
+/* Flex-Shrink */
+.shrink-example {
+  /* width: 400px; */
+}
+
+.shrink-example .box {
+  width: 200px;
+}
+
+.no-shrink {
+  flex-shrink: 0;
+}
+
+/* Flex-Basis */
+
+.basis-small {
+  flex-basis: 100px;
+}
+
+.basis-large {
+  flex-basis: 250px;
+}
+
+/* flex shorthand  grow, shrink, basis */
+
+.flex-one {
+  flex: 1 1 250px;
+}
+
+.flex-two {
+  flex: 2 2 100px;
+}
+
+/* Order */
+.order-1 {
+  order: 3;
+}
+.order-2 {
+  order: 1;
+}
+.order-3 {
+  order: 2;
+}
+
+/* align-self */
+.align-self-example {
+  align-items: start;
+}
+
+.special-self {
+  align-self: end;
+}

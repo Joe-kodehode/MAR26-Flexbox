@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flexbox</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>CSS Flexbox Examples</h1>
+
+    <!-- Basic Flexbox Container -->
+
+    <section>
+      <h2>Basic Flexbox</h2>
+      <p>
+        When we add display:flex to a parent element, its children line up in a
+        row by default.
+      </p>
+
+      <div class="container">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+      </div>
+    </section>
+
+    <!-- Flex-Direction -->
+    <section>
+      <h2>Flex Direction</h2>
+      <p>
+        Flexbox uses a main axis. By default, items go left to right in a row.
+        We can change that to a column.
+      </p>
+
+      <h3>Row (default)</h3>
+      <div class="container direction-row">
+        <div class="box">A</div>
+        <div class="box">B</div>
+        <div class="box">C</div>
+      </div>
+
+      <h3>Column</h3>
+      <div class="container direction-column">
+        <div class="box">A</div>
+        <div class="box">B</div>
+        <div class="box">C</div>
+      </div>
+    </section>
+
+    <!-- Justify-Content -->
+    <section>
+      <h2>Justify Content</h2>
+      <p>justify-content moves items along the main axis.</p>
+
+      <h3>Center</h3>
+
+      <div class="container justify-center">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+      </div>
+
+      <h3>justify-content: space-between</h3>
+      <div class="container justify-between">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+      </div>
+
+      <h3>justify-content: space-around</h3>
+      <div class="container justify-around">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+      </div>
+
+      <h3>justify-content: space-evenly</h3>
+      <div class="container justify-evenly">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+      </div>
+    </section>
+
+    <!-- Align-items -->
+    <section>
+      <h2>Align Items</h2>
+      <p>
+        align-items moves items on the cross axis. In a row, that means up and
+        down. In a column, that means left and right
+      </p>
+
+      <h3>align-items: center</h3>
+      <div class="container tall-container align-center">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+      </div>
+
+      <h3>align-items: end</h3>
+      <div class="container tall-container align-end">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+      </div>
+    </section>
+
+    <!-- Gap -->
+
+    <section>
+      <h2>Gap</h2>
+      <p>gap adds space between flex items.</p>
+
+      <div class="container with-gap">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+      </div>
+    </section>
+
+    <!-- flex-wrap -->
+    <section>
+      <h2>Flex Wrap</h2>
+      <p>
+        Normally, flex items try to stay on one line. flex-wrap: wrap lets them
+        move onto a new line if they don't have space
+      </p>
+
+      <div class="container wrap-example">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+        <div class="box">Box 4</div>
+        <div class="box">Box 5</div>
+        <div class="box">Box 6</div>
+      </div>
+    </section>
+
+    <!-- flex-grow -->
+    <section>
+      <h2>Flex Grow</h2>
+      <p>flex-grow decides which items grow to fill extra space.</p>
+
+      <div class="container grow-example">
+        <div class="box grow-1">Box 1</div>
+        <div class="box grow-2">Box 2</div>
+        <div class="box grow-3">Box 3</div>
+      </div>
+    </section>
+
+    <!-- flex-shrink -->
+    <section>
+      <h2>Flex Shrink</h2>
+      <p>flex-shrink decides how items shrink when there is NOT enough space</p>
+
+      <div class="container shrink-example">
+        <div class="box no-shrink">No Shrink</div>
+        <div class="box">Shrink</div>
+        <div class="box">Shrink</div>
+      </div>
+    </section>
+
+    <!-- Flex-Basis -->
+    <section>
+      <h2>Flex-Basis</h2>
+      <p>flex-basis sets the starting size of a flex item</p>
+
+      <div class="container basis-example">
+        <div class="box basis-small">Small</div>
+        <div class="box basis-large">Large</div>
+        <div class="box basis-small">Small</div>
+      </div>
+    </section>
+
+    <!-- The flex shorthand -->
+    <section>
+      <h2>Flex Shorthand</h2>
+      <p>"flex" is a shorthand for: flex-grow, flex-shrink and flex-basis</p>
+
+      <div class="container shorthand-example">
+        <div class="box flex-one">Box 1</div>
+        <div class="box flex-two">Box 2</div>
+        <div class="box flex-one">Box 3</div>
+      </div>
+    </section>
+
+    <!-- Order -->
+    <section>
+      <h2>Order</h2>
+      <p>order changes the visual order of items.</p>
+
+      <div class="container order-example">
+        <div class="box order-1">Box 1</div>
+        <div class="box order-2">Box 2</div>
+        <div class="box order-3">Box 3</div>
+      </div>
+    </section>
+
+    <!-- Align-Self -->
+    <section>
+      <h2>Align-Self</h2>
+      <p>align-self lets one item align differently from the others</p>
+
+      <div class="container tall-container align-self-example">
+        <div class="box">Box 1</div>
+        <div class="box special-self">Box 2</div>
+        <div class="box">Box 3</div>
+      </div>
+    </section>
+  </body>
+</html>
